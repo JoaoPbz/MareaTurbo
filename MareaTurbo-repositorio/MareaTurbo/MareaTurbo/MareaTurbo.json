@@ -1,0 +1,11 @@
+{
+  "name": "MareaTurbo",
+  "version": "1.0",
+  "authors": ["Equipe"],
+  "description": "Bot com mira kNN, Wave Surfing no duelo e movimento de risco minimo no melee; aprende durante a batalha.",
+  "homepage": "",
+  "countryCodes": ["br"],
+  "gameTypes": ["classic", "melee", "1v1"],
+  "platform": "JVM",
+  "programmingLang": "Java 11"
+}
